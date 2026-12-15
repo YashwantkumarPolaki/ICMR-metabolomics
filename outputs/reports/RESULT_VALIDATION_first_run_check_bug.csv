@@ -1,0 +1,48 @@
+area,check,result,detail
+tables,model comparison has one row per analysis and model,PASS,"24 ST003390, 12 M4"
+tables,"metrics are finite and within [0, 1]",PASS,
+tables,confusion counts add up to the sample size,PASS,
+tables,one out-of-fold prediction per sample; confusion counts recomputed,PASS,[]
+tables,biomarker p and q values recomputed from the matrices,PASS,1101 features
+tables,no biomarker is marked independently validated,PASS,
+leakage,models receive every feature (no label-based preselection),PASS,
+leakage,AN005559: no two samples have identical profiles,PASS,0 duplicates
+leakage,AN005560: no two samples have identical profiles,PASS,0 duplicates
+leakage,AN005561: no two samples have identical profiles,PASS,0 duplicates
+leakage,AN005564: no two samples have identical profiles,PASS,0 duplicates
+leakage,LogisticRegression: changing held-out rows leaves the fitted model unchanged,PASS,"AN005561, fold 1"
+leakage,LASSO: changing held-out rows leaves the fitted model unchanged,PASS,"AN005561, fold 1"
+leakage,SVM: changing held-out rows leaves the fitted model unchanged,PASS,"AN005561, fold 1"
+leakage,RandomForest: changing held-out rows leaves the fitted model unchanged,PASS,"AN005561, fold 1"
+leakage,XGBoost: changing held-out rows leaves the fitted model unchanged,PASS,"AN005561, fold 1"
+leakage,LightGBM: changing held-out rows leaves the fitted model unchanged,PASS,"AN005561, fold 1"
+leakage,subject identifiers available to rule out repeated subjects,FLAG,not deposited; independence of samples is assumed
+permutation,PERMUTATION_TESTS: p values are valid (1+k)/(1+N) and null AUC is near 0.5,PASS,"p=[0.005, 0.005, 0.005, 0.005]"
+permutation,PLSDA_RESULTS: p values are valid (1+k)/(1+N) and null AUC is near 0.5,PASS,"p=[0.005, 0.005, 0.005, 0.005]"
+sensitivity,primary AUC column matches the comparison table,PASS,
+sensitivity,no variant lowers AUC by more than 0.05,PASS,largest drop 0.018 over 12 variants
+shap,AN005559: one finite value per sample and feature,PASS,
+shap,AN005559: base value plus SHAP equals the model output,FAIL,max gap 2.48e-01
+shap,AN005559: feature ranking stable between folds (Spearman >= 0.5),PASS,0.66
+shap,AN005560: one finite value per sample and feature,PASS,
+shap,AN005560: base value plus SHAP equals the model output,FAIL,max gap 3.13e-01
+shap,AN005560: feature ranking stable between folds (Spearman >= 0.5),PASS,0.69
+shap,AN005561: one finite value per sample and feature,PASS,
+shap,AN005561: base value plus SHAP equals the model output,FAIL,max gap 1.70e-01
+shap,AN005561: feature ranking stable between folds (Spearman >= 0.5),PASS,0.66
+shap,AN005564: one finite value per sample and feature,PASS,
+shap,AN005564: base value plus SHAP equals the model output,FAIL,max gap 3.24e-02
+shap,AN005564: feature ranking stable between folds (Spearman >= 0.5),FLAG,0.32
+shap,AN005561 SHAP values reproduced by recomputation,PASS,
+pathways,p and q values recomputed from the counts,PASS,
+pathways,every listed hit is a significant measured metabolite,PASS,[]
+pathways,each KEGG compound is mapped from one feature name,FLAG,1-Methylhistidine=C01152; 3-Methylhistidine=C01152
+pathways,all mappings are exact-name matches,FLAG,19 of 134 use an alias or an L-/D- prefix; not manually curated
+pathways,at least one pathway is significant (q < 0.05),FLAG,smallest q 0.127
+confounding,AN005559: overall abundance does not separate the groups,PASS,AUC of sample median abundance 0.604
+confounding,AN005560: overall abundance does not separate the groups,PASS,AUC of sample median abundance 0.376
+confounding,AN005561: overall abundance does not separate the groups,FLAG,AUC of sample median abundance 0.747
+confounding,AN005564: overall abundance does not separate the groups,FLAG,AUC of sample median abundance 0.056
+M4,no internal standard is used as a model feature,PASS,0 of 556 columns look like internal standards
+M4,row count and feature count agree with the matrix,PASS,"20 samples, 556 features"
+M4,any model beats chance (permutation p < 0.05),FLAG,AUC 0.150 to 0.460; smallest p 0.428

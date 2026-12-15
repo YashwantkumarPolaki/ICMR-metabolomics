@@ -1,0 +1,73 @@
+stage,analysis_id,step,file,status
+nested CV,AN005559,nested-LogisticRegression,67938a13b03fce935661bf40c8f907e3.joblib,found
+final model,AN005559,final-LogisticRegression,884190b94bf4105d013ada26966bcf77.joblib,found
+nested CV,AN005559,nested-LASSO,8586ee17265cdad002e82ec41d0c1c5a.joblib,found
+final model,AN005559,final-LASSO,492954e4f7c15748cc101c10fe76c64e.joblib,found
+nested CV,AN005559,nested-SVM,27c9f2ba19a3a2f71067eb6859b5d565.joblib,found
+final model,AN005559,final-SVM,71a8f08f76d02c545c7bffe953a9d4b7.joblib,found
+nested CV,AN005559,nested-RandomForest,c142f2e016af49d4a1d7dc220187a03e.joblib,found
+final model,AN005559,final-RandomForest,26d9d1e0f9ac9be19957e6eb4739a58d.joblib,found
+nested CV,AN005559,nested-XGBoost,7fa56c44e43104796eff3be9dfcf9fd2.joblib,found
+final model,AN005559,final-XGBoost,f9b44721d02df68908778f2ed209d73a.joblib,found
+nested CV,AN005559,nested-LightGBM,36c987a66275c1ed86b64a8d53b75957.joblib,found
+final model,AN005559,final-LightGBM,193f583cb11cfde5e1f31133fe830b1a.joblib,found
+permutation,AN005559,permutation,2501a8b0ff58b15858eb055e7dd31fa2.joblib,found
+sensitivity: median normalised,AN005559,nested-LogisticRegression,278b24dac74f7976ca38aab46dfdcd1d.joblib,found
+sensitivity: median normalised,AN005559,nested-XGBoost,1e8a993c5fcf20e95f0adf7f38b1fd4e.joblib,found
+PLS-DA,AN005559,plsda,537b3ee0236660d389cd49db41e609ab.joblib,not yet computed
+SHAP,AN005559,shap,e37fee12fec1520b53775fe1b9dcd49d.joblib,not yet computed
+nested CV,AN005560,nested-LogisticRegression,db4cfa45f11da29f0b27a617308950c4.joblib,found
+final model,AN005560,final-LogisticRegression,95fc2213172271a8b0cbcda8a58ea8a2.joblib,found
+nested CV,AN005560,nested-LASSO,007610eb81551a0b5e786272540b3258.joblib,found
+final model,AN005560,final-LASSO,4f355e3490ad997d94fa996143c6c030.joblib,found
+nested CV,AN005560,nested-SVM,a4569f9e160bc105484b9da1ffd36c33.joblib,found
+final model,AN005560,final-SVM,b7f4cf515ceea4717c305c6264740e2b.joblib,found
+nested CV,AN005560,nested-RandomForest,da07279547216d2d813ad2178ef2d0d7.joblib,found
+final model,AN005560,final-RandomForest,489ce2d07db5d382f5796ff2773173ac.joblib,found
+nested CV,AN005560,nested-XGBoost,75694b6a5f4b960f2d5c3a869d996c75.joblib,found
+final model,AN005560,final-XGBoost,7ba7eca572ec0893643afae97f6f98ca.joblib,found
+nested CV,AN005560,nested-LightGBM,3379fc1bf8bef363f73b6120d6ece89c.joblib,found
+final model,AN005560,final-LightGBM,e033f8ca21178c1b3e29ee40367adbaa.joblib,found
+permutation,AN005560,permutation,cc90abd9fa4eb0a84df117afc7fbc408.joblib,found
+sensitivity: median normalised,AN005560,nested-LogisticRegression,da98eb7545020c9e969ae7b6c2bde727.joblib,found
+sensitivity: median normalised,AN005560,nested-XGBoost,e8bf7f062cd312bb3fc3ef0299cc3677.joblib,found
+PLS-DA,AN005560,plsda,8c5b4e9d68112fa41828b5dbed965949.joblib,not yet computed
+SHAP,AN005560,shap,46bf479babc66fa3cdeeb9c19c43c022.joblib,not yet computed
+nested CV,AN005561,nested-LogisticRegression,ef1fff42c79ec40097fa473b97e4373b.joblib,found
+final model,AN005561,final-LogisticRegression,fcddde6d1b11f382095e3aa3e587b125.joblib,found
+nested CV,AN005561,nested-LASSO,f1b836dd00a1c4bb9010771cfb292465.joblib,found
+final model,AN005561,final-LASSO,aad9ca36dfba2ba8ca06efd8961e8529.joblib,found
+nested CV,AN005561,nested-SVM,36edc57cc6936fc236d2da01ddd24a5b.joblib,found
+final model,AN005561,final-SVM,44b591042f9492707f70f03f635ba8b9.joblib,found
+nested CV,AN005561,nested-RandomForest,b2bf3fa1b9283e10d19b690b57dc72cf.joblib,found
+final model,AN005561,final-RandomForest,2e4392217612d2a4d52d678140555fe4.joblib,found
+nested CV,AN005561,nested-XGBoost,b0664705b5ca767fd434e602c830e6a8.joblib,found
+final model,AN005561,final-XGBoost,9f4512520d181338b7d78546266ed418.joblib,found
+nested CV,AN005561,nested-LightGBM,720d245ed323eae4e387451fafbf8bf0.joblib,found
+final model,AN005561,final-LightGBM,659ce1f6e2a9a03f5e17fa0f0d1d5402.joblib,found
+permutation,AN005561,permutation,9708790c350cb7fb8d8761496cf510c9.joblib,found
+sensitivity: median normalised,AN005561,nested-LogisticRegression,4f6e3b2c87c078624c343d0fd8079d21.joblib,found
+sensitivity: median normalised,AN005561,nested-XGBoost,ee861e270a3f384100348ea6617da18c.joblib,found
+sensitivity: without glucose,AN005561,nested-LogisticRegression,a1c392029e254fe11dcc2a2be7fbf54f.joblib,found
+sensitivity: without glucose,AN005561,nested-XGBoost,da0729e349038909bf77086d7b3e2e6e.joblib,found
+sensitivity: without sugars,AN005561,nested-LogisticRegression,82efe09be4ed85a7527be12a934164bb.joblib,found
+sensitivity: without sugars,AN005561,nested-XGBoost,3b9a0d34dc8fee33b34e54adc2c05ae9.joblib,found
+PLS-DA,AN005561,plsda,956178c91848b48149efaaceb3b3edd4.joblib,not yet computed
+SHAP,AN005561,shap,1b7515801b8fe6536084bc68da3d7c22.joblib,not yet computed
+nested CV,AN005564,nested-LogisticRegression,547cc4e466945fb02cc840283a48b6c8.joblib,found
+final model,AN005564,final-LogisticRegression,8b9f56b29eddefab7f4aa7b77ec50674.joblib,found
+nested CV,AN005564,nested-LASSO,98cb0718100658830aa8526d71377b56.joblib,found
+final model,AN005564,final-LASSO,baddcaf02ef4e02262a7dd1c687e0ca3.joblib,found
+nested CV,AN005564,nested-SVM,84013f736bd3245daa63b54ab6752594.joblib,found
+final model,AN005564,final-SVM,fb1c269b802a6b5b5cd191558778c701.joblib,found
+nested CV,AN005564,nested-RandomForest,bca7c93e46a18598a339a5fc7ea12af2.joblib,found
+final model,AN005564,final-RandomForest,5cbcc844136e48267744b67109bbc819.joblib,found
+nested CV,AN005564,nested-XGBoost,18995a34e7d20ee84ea035978edd181f.joblib,found
+final model,AN005564,final-XGBoost,1d7948bb2d6991f0080e54da402e58b4.joblib,found
+nested CV,AN005564,nested-LightGBM,04c4fdd83846daf5ff92221eb97960ce.joblib,found
+final model,AN005564,final-LightGBM,620fb592e2e93b4d202775d0a38d1886.joblib,found
+permutation,AN005564,permutation,3214199c6788b7100895b5429c586b76.joblib,found
+sensitivity: median normalised,AN005564,nested-LogisticRegression,9dbf97d93e84b14121b5419083fcbca5.joblib,found
+sensitivity: median normalised,AN005564,nested-XGBoost,c95ff52c50489a9a49e5539df13d93bc.joblib,not yet computed
+PLS-DA,AN005564,plsda,44b480aeb481aff699c6b9ee5818ffd5.joblib,not yet computed
+SHAP,AN005564,shap,047a85c92e8d4943c7060fc0ad344c1f.joblib,not yet computed

@@ -1,0 +1,65 @@
+pathway_id,pathway,measured_in_pathway,significant_in_pathway,expected,p_value,hits,q_bh,background_size,n_significant
+map00650,Butanoate metabolism,7,6,2.263157894736842,0.004669732578535248,Acetoacetic acid; Butyric acid; Fumaric acid; Glutamic acid; Oxoglutaric acid; Pyruvic acid,0.12680352993731864,133,43
+map01210,2-Oxocarboxylic acid metabolism,13,9,4.203007518796992,0.004735139237232207,2-Ketobutyric acid; Alpha-ketoisovaleric acid; Aminoadipic acid; Citric acid; Glutamic acid; Ketoleucine; Oxoglutaric acid; Pyruvic acid; Tyrosine,0.12680352993731864,133,43
+map01230,Biosynthesis of amino acids,18,11,5.819548872180451,0.006843963410274326,2-Ketobutyric acid; Alpha-ketoisovaleric acid; Aminoadipic acid; Citric acid; Glutamic acid; Ketoleucine; Oxoglutaric acid; Pyruvic acid; S-Adenosylhomocysteine; Shikimic acid; Tyrosine,0.12680352993731864,133,43
+map04066,HIF-1 signaling pathway,4,4,1.2932330827067668,0.009906525776353018,D-Glucose; L-Lactic acid; Oxoglutaric acid; Pyruvic acid,0.12680352993731864,133,43
+map00785,Lipoic acid metabolism,4,4,1.2932330827067668,0.009906525776353018,Alpha-ketoisovaleric acid; Ketoleucine; Oxoglutaric acid; Pyruvic acid,0.12680352993731864,133,43
+map04922,Glucagon signaling pathway,8,6,2.5864661654135337,0.014016198833924385,Citric acid; D-Glucose; Fumaric acid; L-Lactic acid; Oxoglutaric acid; Pyruvic acid,0.14950612089519344,133,43
+map04931,Insulin resistance,3,3,0.9699248120300752,0.032196208773147314,D-Fructose; D-Glucose; Pyruvic acid,0.21036137838163813,133,43
+map05415,Diabetic cardiomyopathy,3,3,0.9699248120300752,0.032196208773147314,D-Fructose; D-Glucose; Pyruvic acid,0.21036137838163813,133,43
+map00250,"Alanine, aspartate and glutamate metabolism",7,5,2.263157894736842,0.035660647004299224,Citric acid; Fumaric acid; Glutamic acid; Oxoglutaric acid; Pyruvic acid,0.21036137838163813,133,43
+map00290,"Valine, leucine and isoleucine biosynthesis",5,4,1.6165413533834587,0.03755264422198933,2-Ketobutyric acid; Alpha-ketoisovaleric acid; Ketoleucine; Pyruvic acid,0.21036137838163813,133,43
+map01240,Biosynthesis of cofactors,14,8,4.526315789473684,0.03944275844655715,Alpha-ketoisovaleric acid; Citric acid; Glutamic acid; Oxoglutaric acid; Pyruvic acid; S-Adenosylhomocysteine; Shikimic acid; Tyrosine,0.21036137838163813,133,43
+map05230,Central carbon metabolism in cancer,14,8,4.526315789473684,0.03944275844655715,Citric acid; D-Glucose; Fumaric acid; Glutamic acid; L-Lactic acid; Oxoglutaric acid; Pyruvic acid; Tyrosine,0.21036137838163813,133,43
+map00350,Tyrosine metabolism,6,4,1.9398496240601504,0.08560937355131809,Acetoacetic acid; Fumaric acid; Pyruvic acid; Tyrosine,0.3019131665174254,133,43
+map00360,Phenylalanine metabolism,6,4,1.9398496240601504,0.08560937355131809,Fumaric acid; N-Acetyl-L-phenylalanine; Pyruvic acid; Tyrosine,0.3019131665174254,133,43
+map04742,Taste transduction,6,4,1.9398496240601504,0.08560937355131809,Citric acid; D-Fructose; D-Glucose; Glutamic acid,0.3019131665174254,133,43
+map00053,Ascorbate and aldarate metabolism,6,4,1.9398496240601504,0.08560937355131809,Glucaric acid; Oxoglutaric acid; Pyruvic acid; Threonic acid,0.3019131665174254,133,43
+map00052,Galactose metabolism,4,3,1.2932330827067668,0.0990652577635302,D-Fructose; D-Glucose; D-Mannose,0.3019131665174254,133,43
+map00280,"Valine, leucine and isoleucine degradation",4,3,1.2932330827067668,0.0990652577635302,Acetoacetic acid; Alpha-ketoisovaleric acid; Ketoleucine,0.3019131665174254,133,43
+map00051,Fructose and mannose metabolism,4,3,1.2932330827067668,0.0990652577635302,D-Fructose; D-Mannose; L-Lactic acid,0.3019131665174254,133,43
+map00010,Glycolysis / Gluconeogenesis,4,3,1.2932330827067668,0.0990652577635302,D-Glucose; L-Lactic acid; Pyruvic acid,0.3019131665174254,133,43
+map00770,Pantothenate and CoA biosynthesis,4,3,1.2932330827067668,0.0990652577635302,Alpha-ketoisovaleric acid; Pyruvic acid; Uracil,0.3019131665174254,133,43
+map01200,Carbon metabolism,14,7,4.526315789473684,0.1181133619876937,Citric acid; D-Gluconic acid; Fumaric acid; Glutamic acid; Glycolate; Oxoglutaric acid; Pyruvic acid,0.3436025076005635,133,43
+map00430,Taurine and hypotaurine metabolism,7,4,2.263157894736842,0.15220767561400994,Cysteic acid; Glutamic acid; Oxoglutaric acid; Pyruvic acid,0.38965164957186543,133,43
+map00660,C5-Branched dibasic acid metabolism,7,4,2.263157894736842,0.15220767561400994,2-Ketobutyric acid; Glutamic acid; Oxoglutaric acid; Pyruvic acid,0.38965164957186543,133,43
+map00020,Citrate cycle (TCA cycle),7,4,2.263157894736842,0.15220767561400994,Citric acid; Fumaric acid; Oxoglutaric acid; Pyruvic acid,0.38965164957186543,133,43
+map00030,Pentose phosphate pathway,5,3,1.6165413533834587,0.19133417807584138,D-Gluconic acid; D-Glucose; Pyruvic acid,0.43416892914683197,133,43
+map00520,Amino sugar and nucleotide sugar metabolism,5,3,1.6165413533834587,0.19133417807584138,D-Fructose; D-Glucose; D-Mannose,0.43416892914683197,133,43
+map00220,Arginine biosynthesis,5,3,1.6165413533834587,0.19133417807584138,Fumaric acid; Glutamic acid; Oxoglutaric acid,0.43416892914683197,133,43
+map00270,Cysteine and methionine metabolism,8,4,2.5864661654135337,0.2326806239397625,2-Ketobutyric acid; Cysteic acid; Pyruvic acid; S-Adenosylhomocysteine,0.43416892914683197,133,43
+map00040,Pentose and glucuronate interconversions,3,2,0.9699248120300752,0.244220022645093,Oxoglutaric acid; Pyruvic acid,0.43416892914683197,133,43
+map00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",3,2,0.9699248120300752,0.244220022645093,Shikimic acid; Tyrosine,0.43416892914683197,133,43
+map04082,Neuroactive ligand signaling,3,2,0.9699248120300752,0.244220022645093,Choline; Glutamic acid,0.43416892914683197,133,43
+map04900,Neuroendocrine signaling pathway of hypothalamus-pituitary axis,3,2,0.9699248120300752,0.244220022645093,Glutamic acid; Tyrosine,0.43416892914683197,133,43
+map04727,GABAergic synapse,3,2,0.9699248120300752,0.244220022645093,Glutamic acid; Oxoglutaric acid,0.43416892914683197,133,43
+map04148,Efferocytosis,3,2,0.9699248120300752,0.244220022645093,D-Glucose; L-Lactic acid,0.43416892914683197,133,43
+map04964,Proximal tubule bicarbonate reclamation,3,2,0.9699248120300752,0.244220022645093,Glutamic acid; Oxoglutaric acid,0.43416892914683197,133,43
+map00640,Propanoate metabolism,6,3,1.9398496240601504,0.29705898260036456,2-Hydroxybutyric acid; 2-Ketobutyric acid; L-Lactic acid,0.487481407344188,133,43
+map04973,Carbohydrate digestion and absorption,6,3,1.9398496240601504,0.29705898260036456,Butyric acid; D-Fructose; D-Glucose,0.487481407344188,133,43
+map00620,Pyruvate metabolism,6,3,1.9398496240601504,0.29705898260036456,Fumaric acid; L-Lactic acid; Pyruvic acid,0.487481407344188,133,43
+map04974,Protein digestion and absorption,12,5,3.8796992481203008,0.33495895105684786,Butyric acid; Glutamic acid; Isobutyric acid; Isovaleric acid; Tyrosine,0.5359343216909566,133,43
+map00340,Histidine metabolism,4,2,1.2932330827067668,0.3893747875266559,Glutamic acid; Oxoglutaric acid,0.593333009564428,133,43
+map01250,Biosynthesis of nucleotide sugars,4,2,1.2932330827067668,0.3893747875266559,D-Fructose; D-Mannose,0.593333009564428,133,43
+map00630,Glyoxylate and dicarboxylate metabolism,14,5,4.526315789473684,0.4946756706279644,Citric acid; Glutamic acid; Glycolate; Oxoglutaric acid; Pyruvic acid,0.7362614632602261,133,43
+map00310,Lysine degradation,8,3,2.5864661654135337,0.5095075661803516,Acetoacetic acid; Aminoadipic acid; Oxoglutaric acid,0.7411019144441479,133,43
+map04981,Folate transport and metabolism,5,2,1.6165413533834587,0.5214018604938652,Choline; S-Adenosylhomocysteine,0.741549312702386,133,43
+map02010,ABC transporters,15,5,4.849624060150376,0.5702795293423311,Choline; D-Fructose; D-Glucose; D-Mannose; Glutamic acid,0.7934323886501997,133,43
+map00470,D-Amino acid metabolism,9,3,2.9097744360902253,0.6036287265421519,Glutamic acid; Oxoglutaric acid; Pyruvic acid,0.8109738232839883,133,43
+map01232,Nucleotide metabolism,6,2,1.9398496240601504,0.6335732994406158,Uracil; Xanthine,0.8109738232839883,133,43
+map00670,One carbon pool by folate,6,2,1.9398496240601504,0.6335732994406158,Choline; S-Adenosylhomocysteine,0.8109738232839883,133,43
+map04080,Neuroactive ligand-receptor interaction,6,2,1.9398496240601504,0.6335732994406158,Cysteic acid; Glutamic acid,0.8109738232839883,133,43
+map04024,cAMP signaling pathway,3,1,0.9699248120300752,0.6935085806118348,L-Lactic acid,0.8702852776305379,133,43
+map00760,Nicotinate and nicotinamide metabolism,7,2,2.263157894736842,0.7247236340808096,Fumaric acid; Pyruvic acid,0.8751379732296569,133,43
+map00970,Aminoacyl-tRNA biosynthesis,7,2,2.263157894736842,0.7247236340808096,Glutamic acid; Tyrosine,0.8751379732296569,133,43
+map00330,Arginine and proline metabolism,11,3,3.556390977443609,0.7547520609310928,4-Guanidinobutanoic acid; Glutamic acid; Pyruvic acid,0.8945209611035174,133,43
+map00260,"Glycine, serine and threonine metabolism",13,3,4.203007518796992,0.8571864803609532,2-Ketobutyric acid; Choline; Pyruvic acid,0.9692717747950245,133,43
+map00230,Purine metabolism,5,1,1.6165413533834587,0.8632576744268187,Xanthine,0.9692717747950245,133,43
+map00410,beta-Alanine metabolism,5,1,1.6165413533834587,0.8632576744268187,Uracil,0.9692717747950245,133,43
+map04976,Bile secretion,15,3,4.849624060150376,0.9209827434252905,Choline; D-Glucose; Oxoglutaric acid,1.0,133,43
+map00240,Pyrimidine metabolism,7,1,2.263157894736842,0.9399397019812675,Uracil,1.0,133,43
+map04978,Mineral absorption,7,1,2.263157894736842,0.9399397019812675,D-Glucose,1.0,133,43
+map00380,Tryptophan metabolism,4,0,1.2932330827067668,1.0,,1.0,133,43
+map00120,Primary bile acid biosynthesis,7,0,2.263157894736842,1.0,,1.0,133,43
+map00920,Sulfur metabolism,6,0,1.9398496240601504,1.0,,1.0,133,43
+map04979,Cholesterol metabolism,4,0,1.2932330827067668,1.0,,1.0,133,43

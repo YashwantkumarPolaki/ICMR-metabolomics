@@ -1,0 +1,17 @@
+analysis_id,contrast,group,male,female,analysis_label
+AN005360,diabetes_within_ICM,case,13,1,exploratory heart-tissue analysis
+AN005360,diabetes_within_ICM,control,9,7,exploratory heart-tissue analysis
+AN005361,diabetes_within_ICM,case,13,1,exploratory heart-tissue analysis
+AN005361,diabetes_within_ICM,control,9,7,exploratory heart-tissue analysis
+AN005362,diabetes_within_ICM,case,13,1,exploratory heart-tissue analysis
+AN005362,diabetes_within_ICM,control,9,7,exploratory heart-tissue analysis
+AN005363,diabetes_within_ICM,case,13,1,exploratory heart-tissue analysis
+AN005363,diabetes_within_ICM,control,9,7,exploratory heart-tissue analysis
+AN005360,diabetic_ICM_vs_donor,case,13,1,exploratory heart-tissue analysis
+AN005360,diabetic_ICM_vs_donor,control,10,10,exploratory heart-tissue analysis
+AN005361,diabetic_ICM_vs_donor,case,13,1,exploratory heart-tissue analysis
+AN005361,diabetic_ICM_vs_donor,control,10,10,exploratory heart-tissue analysis
+AN005362,diabetic_ICM_vs_donor,case,13,1,exploratory heart-tissue analysis
+AN005362,diabetic_ICM_vs_donor,control,10,9,exploratory heart-tissue analysis
+AN005363,diabetic_ICM_vs_donor,case,13,1,exploratory heart-tissue analysis
+AN005363,diabetic_ICM_vs_donor,control,10,9,exploratory heart-tissue analysis

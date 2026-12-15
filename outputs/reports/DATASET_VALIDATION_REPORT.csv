@@ -1,0 +1,7 @@
+analysis_id,chromatography,column,sample_type,units,n_samples_metadata,n_samples_with_data,n_positive_with_data,n_negative_with_data,n_features,duplicate_sample_ids,duplicate_feature_names,unmatched_data_samples,non_numeric_or_negative_cells,missing_cells,zero_cells,constant_features,internal_standard_suspects,samples_gt10pct_extreme,sample_median_abundance_auc,status,warnings
+AN005559,HILIC,"Waters ACQUITY UPLC BEH Amide (100 x 2.1mm,1.7um)",Blood (serum),ng/ml,300,300,100,200,103,0,0,0,0,0,0,0,0,0,0.6039,valid,
+AN005560,Reversed phase,"Thermo Hypersil GOLD aQ (100 x 2.1mm,1.9um)",Blood (serum),ng/mL,300,300,100,200,98,0,0,0,0,0,0,0,0,1,0.3763,valid,
+AN005561,Reversed phase,"Waters ACQUITY UPLC HSS C18 (100 x 2.1mm,1.8um)",Blood (serum),ng/mL,300,300,100,200,71,0,0,0,0,0,0,0,0,0,0.74725,valid,
+AN005562,Reversed phase,"ACE Excel 2 C18-PFP (100 x 2.1mm,2um)",Blood (serum),ng/mL,300,100,100,0,76,0,4,0,0,0,0,0,0,0,,valid_with_warnings,only 100 of 300 listed samples have data; single phenotype: classification impossible
+AN005563,Reversed phase,"ACE Excel 2 C18-PFP (100 x 2.1mm,2um)",Blood (serum),ng/mL,300,100,100,0,166,0,0,0,0,0,0,0,0,0,,valid_with_warnings,only 100 of 300 listed samples have data; single phenotype: classification impossible
+AN005564,Reversed phase,"Waters ACQUITY UPLC HSS C18 (100 x 2.1mm,1.8um)",Blood (serum),uM,300,300,100,200,829,0,0,0,0,0,0,0,0,0,0.05590000000000001,valid,

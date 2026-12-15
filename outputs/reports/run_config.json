@@ -1,0 +1,56 @@
+{
+  "study_id": "ST003390",
+  "matrix": "serum",
+  "platform": "targeted LC-MS",
+  "external_dir": "D:\\ICMR\\External_Datasets\\T2DM\\ST003390",
+  "m4_clean_matrix": "D:\\ICMR\\M4_ST000816\\ST000816_M4_Baseline_Clean_ML_Matrix.csv",
+  "analyses": [
+    "AN005559",
+    "AN005560",
+    "AN005561",
+    "AN005562",
+    "AN005563",
+    "AN005564"
+  ],
+  "analysis_names": {
+    "AN005559": "amino acids and nucleosides",
+    "AN005560": "bile acids and fatty acids",
+    "AN005561": "organic acids and carbohydrates",
+    "AN005562": "bacteria-derived metabolites",
+    "AN005563": "acylcarnitines and lysophospholipids",
+    "AN005564": "other lipids"
+  },
+  "positive_label": "T2DM",
+  "negative_label": "Healthy Control",
+  "seed": 20260916,
+  "n_jobs": 1,
+  "cv": {
+    "outer_splits": 5,
+    "outer_repeats": 5,
+    "inner_splits": 3
+  },
+  "n_bootstrap": 2000,
+  "n_permutations": 200,
+  "glucose_features": [
+    "D-Glucose"
+  ],
+  "sugar_features": [
+    "D-Glucose",
+    "D-Fructose",
+    "D-Galactose",
+    "D-Mannose",
+    "D-Ribose",
+    "Erythrose",
+    "Fucose",
+    "D-Gluconic acid",
+    "D-Glucuronic acid",
+    "Glucaric acid",
+    "Galactaric acid",
+    "Ribonic acid"
+  ],
+  "shap_min_auc_ci_low": 0.7,
+  "m4_permutations": {
+    "linear": 1000,
+    "ensemble": 100
+  }
+}

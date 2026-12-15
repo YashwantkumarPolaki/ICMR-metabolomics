@@ -1,0 +1,4 @@
+subset,n,sample_number_min,sample_number_median,sample_number_max,median_abundance_AN005559,median_abundance_AN005560,median_abundance_AN005561,median_abundance_AN005564,primary_LR_auc_vs_control_AN005559,primary_LR_auc_vs_control_AN005560,primary_LR_auc_vs_control_AN005561,primary_LR_auc_vs_control_AN005564
+control,200,1,114.5,257,233.94549999999998,45.728249999999996,167.784,0.34236671350000003,,,,
+T2DM low,87,1,54.0,111,252.978,39.5505,197.9,0.057283762,0.9872988505747127,0.9968965517241379,0.9987068965517241,1.0
+T2DM control-level,13,97,114.0,126,307.499,53.628,188.22,0.32331086,0.946923076923077,0.9423076923076923,0.995,0.9992307692307693

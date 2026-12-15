@@ -1,0 +1,69 @@
+area,check,result,detail
+labelling,validation table is labelled exploratory heart tissue,PASS,
+labelling,differential table is labelled exploratory heart tissue,PASS,
+labelling,sex balance table is labelled exploratory heart tissue,PASS,
+labelling,models table is labelled exploratory heart tissue,PASS,
+source,"AN005360: file hash, sample and feature counts match",PASS,
+source,"AN005361: file hash, sample and feature counts match",PASS,
+source,"AN005362: file hash, sample and feature counts match",PASS,
+source,"AN005363: file hash, sample and feature counts match",PASS,
+sex,sex counts recomputed,PASS,
+differential,p and q values recomputed from the source matrices,PASS,1802 tests
+differential,diabetes_within_ICM (all): any feature survives correction,FLAG,"0 of 454, smallest q 0.504"
+differential,diabetes_within_ICM (male only): any feature survives correction,FLAG,"0 of 449, smallest q 0.232"
+differential,diabetic_ICM_vs_donor (all): any feature survives correction,PASS,"20 of 453, smallest q 0.003"
+differential,diabetic_ICM_vs_donor (male only): any feature survives correction,PASS,"1 of 446, smallest q 0.047"
+models,one row per study and model,PASS,12
+models,ST003274 LogisticRegression: checkpoint matches the current inputs and code,PASS,
+models,ST003274 LogisticRegression: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003274 LogisticRegression: LOOCV rerun reproduces the AUC,PASS,"saved 0.4911, rerun 0.4911"
+permutation,ST003274 LogisticRegression: p is (1+k)/(1+N) with the configured N,PASS,"p=0.4446, N=1000"
+models,ST003274 LASSO: checkpoint matches the current inputs and code,PASS,
+models,ST003274 LASSO: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003274 LASSO: LOOCV rerun reproduces the AUC,PASS,"saved 0.6250, rerun 0.6250"
+permutation,ST003274 LASSO: p is (1+k)/(1+N) with the configured N,PASS,"p=0.2557, N=1000"
+models,ST003274 SVM: checkpoint matches the current inputs and code,PASS,
+models,ST003274 SVM: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003274 SVM: LOOCV rerun reproduces the AUC,PASS,"saved 0.5491, rerun 0.5491"
+permutation,ST003274 SVM: p is (1+k)/(1+N) with the configured N,PASS,"p=0.1578, N=1000"
+models,ST003274 RandomForest: checkpoint matches the current inputs and code,PASS,
+models,ST003274 RandomForest: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003274 RandomForest: LOOCV rerun reproduces the AUC,PASS,"saved 0.4799, rerun 0.4799"
+permutation,ST003274 RandomForest: p is (1+k)/(1+N) with the configured N,PASS,"p=0.4554, N=100"
+models,ST003274 XGBoost: checkpoint matches the current inputs and code,PASS,
+models,ST003274 XGBoost: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003274 XGBoost: LOOCV rerun reproduces the AUC,PASS,"saved 0.3616, rerun 0.3616"
+permutation,ST003274 XGBoost: p is (1+k)/(1+N) with the configured N,PASS,"p=0.6535, N=100"
+models,ST003274 LightGBM: checkpoint matches the current inputs and code,PASS,
+models,ST003274 LightGBM: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003274 LightGBM: LOOCV rerun reproduces the AUC,PASS,"saved 0.4152, rerun 0.4152"
+permutation,ST003274 LightGBM: p is (1+k)/(1+N) with the configured N,PASS,"p=0.6040, N=100"
+models,ST003275 LogisticRegression: checkpoint matches the current inputs and code,PASS,
+models,ST003275 LogisticRegression: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003275 LogisticRegression: LOOCV rerun reproduces the AUC,PASS,"saved 0.7232, rerun 0.7232"
+permutation,ST003275 LogisticRegression: p is (1+k)/(1+N) with the configured N,PASS,"p=0.0470, N=1000"
+models,ST003275 LASSO: checkpoint matches the current inputs and code,PASS,
+models,ST003275 LASSO: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003275 LASSO: LOOCV rerun reproduces the AUC,PASS,"saved 0.5268, rerun 0.5268"
+permutation,ST003275 LASSO: p is (1+k)/(1+N) with the configured N,PASS,"p=0.4256, N=1000"
+models,ST003275 SVM: checkpoint matches the current inputs and code,PASS,
+models,ST003275 SVM: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003275 SVM: LOOCV rerun reproduces the AUC,PASS,"saved 0.6830, rerun 0.6830"
+permutation,ST003275 SVM: p is (1+k)/(1+N) with the configured N,PASS,"p=0.0609, N=1000"
+models,ST003275 RandomForest: checkpoint matches the current inputs and code,PASS,
+models,ST003275 RandomForest: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003275 RandomForest: LOOCV rerun reproduces the AUC,PASS,"saved 0.6562, rerun 0.6562"
+permutation,ST003275 RandomForest: p is (1+k)/(1+N) with the configured N,PASS,"p=0.0693, N=100"
+models,ST003275 XGBoost: checkpoint matches the current inputs and code,PASS,
+models,ST003275 XGBoost: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003275 XGBoost: LOOCV rerun reproduces the AUC,PASS,"saved 0.7009, rerun 0.7009"
+permutation,ST003275 XGBoost: p is (1+k)/(1+N) with the configured N,PASS,"p=0.0495, N=100"
+models,ST003275 LightGBM: checkpoint matches the current inputs and code,PASS,
+models,ST003275 LightGBM: AUC and confusion counts recomputed from saved predictions,PASS,
+models,ST003275 LightGBM: LOOCV rerun reproduces the AUC,PASS,"saved 0.4866, rerun 0.4866"
+permutation,ST003275 LightGBM: p is (1+k)/(1+N) with the configured N,PASS,"p=0.4257, N=100"
+permutation,a model stays below 0.05 after correcting for all heart-tissue models,FLAG,"smallest p 0.047 (ST003275 LogisticRegression), q 0.208 over 12 models"
+permutation,ST003275 LogisticRegression: smallest p reproduced by a full repeat,PASS,"saved 0.0470, repeat 0.0470"
+figures,PCA figure written,PASS,
+confounding,sexes are balanced between groups,FLAG,case: 13 M / 1 F; control: 9 M / 7 F
+scope,results apply to blood-based or early detection,FLAG,end-stage myocardial tissue only; no blood samples analysed

@@ -1,0 +1,7 @@
+check,result,detail
+original and earlier files unchanged,PASS,130 files; changed: none
+refit AN005561 LogisticRegression,PASS,"saved 0.997210, refit 0.997210"
+refit AN005561 XGBoost,PASS,"saved 0.995430, refit 0.995430"
+refit AN005561 LightGBM,PASS,"saved 0.992370, refit 0.992370"
+saved models load and score,PASS,24 models; failures: none
+p and global FDR agree with separate script,PASS,1101 of 1101 matched; q<0.05: 878 vs 878

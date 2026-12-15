@@ -1,0 +1,18 @@
+# Metabolites previously reported for diabetes / diabetes risk. Citations were confirmed by web search.
+# Matching a name here does NOT validate the biomarker in this project.
+- ref: "Wang TJ et al. Nat Med 2011;17:448-453. doi:10.1038/nm.2307"
+  context: higher levels associated with incident diabetes (plasma)
+  direction: up
+  names: [Leucine, Isoleucine, Valine, Tyrosine, Phenylalanine]
+- ref: "Wang TJ et al. J Clin Invest 2013;123:4309-4317. doi:10.1172/JCI64801"
+  context: higher 2-aminoadipic acid associated with incident diabetes
+  direction: up
+  names: [Aminoadipic acid]
+- ref: "Floegel A et al. Diabetes 2013;62:639-648. doi:10.2337/db12-0495"
+  context: lower glycine and LPC 18:2 associated with incident type 2 diabetes (serum)
+  direction: down
+  names: [Glycine, "LysoPC (18:2)", "LPC(18:2)", "LysoPC(18:2)"]
+- ref: "Gall WE et al. PLoS One 2010;5:e10883. doi:10.1371/journal.pone.0010883"
+  context: higher alpha-hydroxybutyrate marks insulin resistance and glucose intolerance
+  direction: up
+  names: [2-Hydroxybutyric acid]

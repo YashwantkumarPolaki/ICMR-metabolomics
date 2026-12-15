@@ -1,0 +1,273 @@
+feature,kegg_id,match_type
+(R)-3-Hydroxyisobutyric acid,,unmapped
+(S)-3_4-Dihydroxybutyric acid,,unmapped
+1-Methyladenosine,C02494,exact name
+1-Methylguanosine,,unmapped
+1-Methylhistidine,C01152,exact name
+1-Methylinosine,,unmapped
+1-Methylnicotinamide,C02918,exact name
+2-Hydroxy-2-methylbutyric acid,,unmapped
+2-Hydroxy-3-methylbutyric acid,,unmapped
+2-Hydroxyadipic acid,C02360,exact name
+2-Hydroxybutyric acid,C05984,manual alias
+2-Hydroxycaproic acid,,unmapped
+2-Ketobutyric acid,C00109,exact name
+2-Methylhexanoic acid,,unmapped
+2-Oxoarginine,C03771,exact name
+2^-O-Methyluridine,,unmapped
+3-Amino-2-piperidone,,unmapped
+3-Hydroxybutyric acid,,unmapped
+3-Hydroxyglutaric acid,,unmapped
+3-Hydroxymethylglutaric acid,,unmapped
+3-Hydroxysebacic acid,,unmapped
+3-Methoxytyrosine,,unmapped
+3-Methyl-2-oxovaleric acid,,unmapped
+3-Methylhistidine,C01152,exact name
+3-Methylvaleric acid,,unmapped
+3-OxoCDCA,,unmapped
+3-OxoDCA,,unmapped
+3OH-5en,,unmapped
+3epi-DCA,,unmapped
+4-Acetamidobutanoic acid,C02946,exact name
+4-Guanidinobutanoic acid,C01035,exact name
+4-Pyridoxic acid,C00847,exact name
+5-Methyluridine,,unmapped
+5^-Methylthioadenosine,C00170,exact name
+5_6-Dihydrouridine,,unmapped
+7-Methylguanine,C02242,exact name
+7-oxoLCA,,unmapped
+Acetic acid,C00033,exact name
+Acetoacetic acid,C00164,exact name
+Adipic acid,C06104,exact name
+Alanine,C01401,exact name
+Alanyl-glycine,,unmapped
+AlloLCA,,unmapped
+Alpha-ketoisovaleric acid,C00141,exact name
+Aminoadipic acid,C00956,manual alias
+Arginine,C02385,exact name
+Asparagine,C16438,exact name
+Aspartic acid,C16433,exact name
+Betaine,C00719,exact name
+Butyric acid,C00246,exact name
+CA,C00695,manual alias
+CDCA,C02528,manual alias
+CDCA-3S,,unmapped
+Capric acid,,unmapped
+Caproic acid,,unmapped
+Caprylic acid(FFA(8:0),,unmapped
+Carnitine,C00487,exact name
+Carnosine,C00386,exact name
+Choline,C00114,exact name
+Citric acid,C00158,exact name
+Citrulline,C00327,exact name
+Creatine,C00300,exact name
+Creatinine,C00791,exact name
+Cysteic acid,C00506,L- prefix
+Cystine,C01420,exact name
+Cytidine,C00475,exact name
+Cytosine,C00380,exact name
+D-Fructose,C00095,exact name
+D-Galactose,C00124,exact name
+D-Gluconic acid,C00257,exact name
+D-Glucose,C00031,manual alias
+D-Glucuronic acid,C00191,exact name
+D-Mannose,C00159,exact name
+D-Ribose,C00121,exact name
+DCA,C04483,manual alias
+DCA-3S,,unmapped
+Dihydrothymine,C00906,exact name
+Erythrose,C01796,D- prefix
+Ethylmalonic Acid,,unmapped
+Ethylmethylacetic acid,,unmapped
+FA(14:1n9),,unmapped
+FFA(10:0),,unmapped
+FFA(10:0)-3-OH,,unmapped
+FFA(10:1n1),,unmapped
+FFA(10:1n8),,unmapped
+FFA(11:0),,unmapped
+FFA(12:0),,unmapped
+FFA(12:0)-3-OH,,unmapped
+FFA(12:0-DC),,unmapped
+FFA(12:1n10),,unmapped
+FFA(13:0),,unmapped
+FFA(13:0)-isomer,,unmapped
+FFA(14:0),,unmapped
+FFA(14:0)-3-OH,,unmapped
+FFA(14:1n5),,unmapped
+FFA(15:0),,unmapped
+FFA(15:0)-isomer,,unmapped
+FFA(16:0),,unmapped
+FFA(16:0)-3-OH,,unmapped
+FFA(16:1)-isomer,,unmapped
+FFA(16:1n7),,unmapped
+FFA(17:0),,unmapped
+FFA(17:0)-isomer,,unmapped
+FFA(18:1n7),,unmapped
+FFA(18:1n9),,unmapped
+FFA(18:2n6),,unmapped
+FFA(18:2n7),,unmapped
+FFA(18:3n3),,unmapped
+FFA(18:3n6),,unmapped
+FFA(18:4),,unmapped
+FFA(19:0),,unmapped
+FFA(19:0)-isomer,,unmapped
+FFA(19:1)-isomer,,unmapped
+FFA(19:1n9),,unmapped
+FFA(20:0),,unmapped
+FFA(20:0)-isomer,,unmapped
+FFA(20:1),,unmapped
+FFA(20:2),,unmapped
+FFA(20:3n3_ n6),,unmapped
+FFA(20:3n9),,unmapped
+FFA(20:4n6),,unmapped
+FFA(20:5n3),,unmapped
+FFA(21:0),,unmapped
+FFA(22:0),,unmapped
+FFA(22:1n9),,unmapped
+FFA(22:2),,unmapped
+FFA(22:3)-isomer-1,,unmapped
+FFA(22:3)-isomer-2,,unmapped
+FFA(22:3n3),,unmapped
+FFA(22:4n6),,unmapped
+FFA(22:5n3),,unmapped
+FFA(22:6n3),,unmapped
+FFA(23:0),,unmapped
+FFA(23:0)-isomer,,unmapped
+FFA(24:0),,unmapped
+FFA(24:1n9),,unmapped
+FFA(8:0)-3-OH,,unmapped
+Fucose,C01019,L- prefix
+Fumaric acid,C00122,exact name
+GCA,C01921,manual alias
+GCA-3S,,unmapped
+GCDCA,C05466,manual alias
+GCDCA-3S,,unmapped
+GDCA,,unmapped
+GDCA-3S,,unmapped
+GHCA,,unmapped
+GLCA,,unmapped
+GLCA-3S,,unmapped
+GUDCA,,unmapped
+Galactaric acid,C00879,exact name
+Glucaric acid,C00818,exact name
+Glutaconic acid,C02214,exact name
+Glutamic acid,C00025,exact name
+Glutamine,C00303,exact name
+Glutaric acid,C00489,exact name
+Glyceraldehyde,C02154,exact name
+Glyceric acid,C00258,exact name
+Glycolate,C00160,exact name
+Glyoxylic acid,C00048,exact name
+Guanidoacetic acid,C00581,exact name
+HCA,,unmapped
+Heptanoic acid(FFA(7:0),,unmapped
+Histidine,C00768,exact name
+Homo-L-Arg,,unmapped
+Hydroxyisocaproic acid,,unmapped
+Hydroxyisovaleric acid,,unmapped
+Hydroxyproline,C01157,exact name
+Hydroxypropionic acid,,unmapped
+Hydroxypyruvic acid,C00168,exact name
+Hypoxanthine,C00262,exact name
+Indoleacetic Acid,C00954,exact name
+Iso-LCA,,unmapped
+IsoCDCA,,unmapped
+Isobutyric acid,C02632,exact name
+Isocaproic acid,C21399,exact name
+Isoleucine,C16434,exact name
+Isovaleric acid,C08262,exact name
+Ketoleucine,C00233,manual alias
+Kynurenine,C01718,exact name
+L-2-Hydroxyglutaric acid,,unmapped
+L-Lactic acid,C00186,exact name
+L-Malic acid,C00149,exact name
+L-Proline,C00148,exact name
+LCA,C03990,manual alias
+LCA-3S,,unmapped
+Leucine,C16439,exact name
+Leucyl-glycine,,unmapped
+Leucyl-leucine,C11332,exact name
+Lysine,C16440,exact name
+MDCA,C18077,exact name
+Malonic acid,C00383,exact name
+Melatonin,C01598,exact name
+Methionine,C00073,exact name
+Methionine sulfoxide,,unmapped
+Methylmalonic acid,C02170,exact name
+N-Acetyaspartic acid,C01042,manual alias
+N-Acetyglutamic acid,,unmapped
+N-Acetyglutamine,,unmapped
+N-Acetyl-L-alanine,,unmapped
+N-Acetyl-L-phenylalanine,C03519,exact name
+N-Acetyl-beta-alanine,C01073,exact name
+N-Acetylhistidine,,unmapped
+N-Acetylornithine,C00437,exact name
+N-Acetylthreonine,,unmapped
+N-Acetyltryptophan,,unmapped
+N-Acetyltyrosine,,unmapped
+N-Acetylvaline,,unmapped
+N-Acetymethionine(NAM),,unmapped
+N-Alpha-acetyllysine,C12989,exact name
+N-Formyl-L-methionine,C03145,exact name
+N-a-Acetyl-L-arginine,,unmapped
+N1-Acetylspermidine,C00612,exact name
+N1-Methyl-2-pyridone-5-carboxamide,C05842,exact name
+N2-Methylguanine,,unmapped
+N2_N2-Dimethylguanosine,,unmapped
+N6-Acetyl-L-lysine,C02727,exact name
+N6-Methyladenosine,,unmapped
+N_N-Dimethylglycine,C01026,exact name
+Niacinamide,C00153,exact name
+NorDCA,,unmapped
+O-Acetylserine,,unmapped
+Ornithine,C01602,exact name
+Oxalic acid,C00209,exact name
+Oxoadipic acid,,unmapped
+Oxoglutaric acid,C00026,exact name
+Pantothenic acid,C00864,exact name
+Phenylacetylglutamine,C04148,exact name
+Phenylalanine,C02057,exact name
+Phytanic acid,C01607,exact name
+Pipecolic acid,C00408,exact name
+Propionic acid,C00163,exact name
+Pseudouridine,C02067,exact name
+Pyroglutamic acid,C01879,exact name
+Pyruvic acid,C00022,exact name
+Ribonic acid,C01685,D- prefix
+S-Adenosylhomocysteine,C00021,exact name
+Sebacic acid,C08277,exact name
+Serine,C00065,exact name
+Serotonin,C00780,exact name
+Shikimic acid,C00493,exact name
+Suberic acid,C08278,exact name
+Succinic acid,C00042,exact name
+Symmetric dimethylarginine,,unmapped
+T-alpha-MCA,,unmapped
+TCA,C05122,manual alias
+TCDCA,C05465,manual alias
+TCDCA-3S,,unmapped
+TDCA,,unmapped
+TDCA-3S,,unmapped
+TLCA,,unmapped
+TLCA-3S,,unmapped
+TUDCA,,unmapped
+TUDCA-3S,,unmapped
+Taurine,C00245,exact name
+Threonic acid,C01620,exact name
+Threonine,C00188,L- prefix
+Thyroxine,C01829,exact name
+Trigonelline,C01004,exact name
+Trimethylamine N-oxide,C01104,exact name
+Tryptophan,C00078,exact name
+Tryptophan betaine,,unmapped
+Tyrosine,C00082,exact name
+UDCA,C07880,manual alias
+Uracil,C00106,exact name
+Uric acid,C00366,exact name
+Uridine,C00299,exact name
+Valeric acid,C00803,exact name
+Valine,C16436,exact name
+Xanthine,C00385,exact name
+alpha-Aminobutyric acid,,unmapped
+beta-UDCA,,unmapped
+cis-Aconitic acid,C00417,exact name

@@ -1,0 +1,13 @@
+analysis_id,variant,model,n_features,roc_auc,primary_roc_auc
+AN005559,sample median normalised,LogisticRegression,103,0.9719599999999999,0.97836
+AN005559,sample median normalised,XGBoost,103,0.97073,0.97065
+AN005560,sample median normalised,LogisticRegression,98,0.98719,0.9865300000000001
+AN005560,sample median normalised,XGBoost,98,0.9629300000000001,0.98109
+AN005561,sample median normalised,LogisticRegression,71,0.9964299999999999,0.9972100000000002
+AN005561,sample median normalised,XGBoost,71,0.99881,0.99543
+AN005561,without glucose (1 removed),LogisticRegression,70,0.99563,0.9972100000000002
+AN005561,without glucose (1 removed),XGBoost,70,0.9951399999999999,0.99543
+AN005561,without all sugars (12 removed),LogisticRegression,59,0.99108,0.9972100000000002
+AN005561,without all sugars (12 removed),XGBoost,59,0.9920899999999999,0.99543
+AN005564,sample median normalised,LogisticRegression,829,0.9994299999999999,0.99979
+AN005564,sample median normalised,XGBoost,829,0.99755,0.9992599999999999
