@@ -3,6 +3,11 @@
 AI-driven metabolomics analysis of type 2 diabetes (T2DM), diabetic kidney disease (DKD) and diabetic
 cardiomyopathy (DCD) data. **Research use only. Not a clinical or diagnostic tool.**
 
+## Team
+- Yashwant ([@YashwantkumarPolaki](https://github.com/YashwantkumarPolaki))
+- Alekhya Korupolu ([@Alekhya848](https://github.com/Alekhya848))
+- M Venkata Jayadeep ([@mvjayadeep16](https://github.com/mvjayadeep16))
+
 ## Status (15 December 2026)
 - 37 of 37 feasible technical requirements are integrated (37 of 43 in scope, 86%). This measures software
   completion only.
